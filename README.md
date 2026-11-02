@@ -4,7 +4,7 @@
 
 I build models that are accurate, efficient and shippable: real-time computer vision deployed with C++ and TensorRT, self-supervised and compressed models for industrial sensing, LLM agents and retrieval (RAG) tested on held-out data, LLM and NLP fine-tuning, and inference services with tests, CI/CD and monitoring.
 
-🗣️ Arabic (native) · English (fluent) · Turkish (basic)
+🗣️ Arabic (native) · English (fluent) 
 
 ---
 
