@@ -1,6 +1,6 @@
 ## Hi, I'm Mohammad 👋
 
-**MSc Artificial Intelligence student** at the University of Surrey (79% average, Distinction level; completing Feb 2027), with an IEEE publication in medical image classification. Available for graduate and junior ML/AI engineering roles from February 2027.
+**MSc Artificial Intelligence student** at the University of Surrey (79% average, Distinction level; completing Feb 2027), with an IEEE publication in medical image classification.
 
 I build models that are accurate, efficient and shippable: real-time computer vision deployed with C++ and TensorRT, self-supervised and compressed models for industrial sensing, LLM agents and retrieval (RAG) tested on held-out data, LLM and NLP fine-tuning, and inference services with tests, CI/CD and monitoring.
 
